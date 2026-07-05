@@ -1,0 +1,9 @@
+[project]
+name = "agent-playground"
+version = "0.1.0"
+description = "Meaningless repo for practicing AI-agent Git workflows"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

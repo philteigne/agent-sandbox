@@ -1,0 +1,4 @@
+# Replace @YOUR-GITHUB-USERNAME with your human GitHub username or team.
+* @YOUR-GITHUB-USERNAME
+.github/workflows/* @YOUR-GITHUB-USERNAME
+.github/CODEOWNERS @YOUR-GITHUB-USERNAME
